@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receitas Famosas</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Logo -->
+    <header class="bg-warning text-center py-3">
+        <h1 class="display-5 m-0">Comidas Tradicionais Brasileiras</h1>
+    </header>
+
+    <!-- Carrossel de Destaques -->
+    <section class="container my-4">
+        <h2 class="text-center mb-4">Itens em Destaque</h2>
+        <div id="carouselDestaque" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner rounded">
+                <div class="carousel-item active">
+                    <img src="https://th.bing.com/th/id/OIP.33eQGK8Tkm6Ia8W5XuFv-AHaE8?w=279&h=186" class="d-block w-100" alt="Feijoada">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://th.bing.com/th/id/OIP.ctEopPdtYDXegXzNCOCSFwHaE9?w=279&h=186" class="d-block w-100" alt="Arroz carreteiro">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://th.bing.com/th/id/OIP.OKI-_9Z4eAtcEb05ppyZAAHaE8?w=263&h=180" class="d-block w-100" alt="Tacacá">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselDestaque" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselDestaque" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Lista de Itens -->
+    <section class="container my-5">
+        <h2 class="text-center mb-4">Todos os Itens</h2>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+            <!-- Feijoada -->
+            <a href="detalhes.html?receita=feijoada" class="col text-decoration-none text-dark">
+                <div class="card" id="lista-receitas">
+                    <img src="https://th.bing.com/th/id/OIP.33eQGK8Tkm6Ia8W5XuFv-AHaE8?w=279&h=186" class="card-img-top" alt="Feijoada">
+                    <div class="card-body">
+                        <h5 class="card-title">Feijoada</h5>
+                        <p class="card-text">Uma das comidas mais tradicionais do Brasil!</p>
+                    </div>
+                </div>
+            </a>
+            <!-- Arroz carreteiro -->
+            <a href="detalhes.html?receita=arroz-carreteiro" class="col text-decoration-none text-dark">
+                <div class="card" id="lista-receitas">
+                    <img src="https://th.bing.com/th/id/OIP.ctEopPdtYDXegXzNCOCSFwHaE9?w=279&h=186" class="card-img-top" alt="Arroz carreteiro">
+                    <div class="card-body">
+                        <h5 class="card-title">Arroz carreteiro</h5>
+                        <p class="card-text">Prato típico dos gaúchos, perfeito para o dia a dia!</p>
+                    </div>
+                </div>
+            </a>
+            <!-- Coxinha -->
+            <a href="detalhes.html?receita=coxinha" class="col text-decoration-none text-dark">
+                <div class="card" id="lista-receitas">
+                    <img src="https://th.bing.com/th/id/OIP.oZPoN1xzKbLq0DHjGRihhgHaF7?w=250&h=200" class="card-img-top" alt="Coxinha">
+                    <div class="card-body">
+                        <h5 class="card-title">Coxinha</h5>
+                        <p class="card-text">Petisco delicioso, crocante por fora e cremoso por dentro.</p>
+                    </div>
+                </div>
+            </a>
+            <!-- Moqueca de Peixe -->
+            <a href="detalhes.html?receita=moqueca" class="col text-decoration-none text-dark">
+                <div class="card" id="lista-receitas">
+                    <img src="https://th.bing.com/th/id/R.0b6e87638d2ea1686a27a081edaeaaaa?rik=0gASXrkNkZzbqw&pid=ImgRaw&r=0" class="card-img-top" alt="Moqueca de Peixe">
+                    <div class="card-body">
+                        <h5 class="card-title">Moqueca de Peixe</h5>
+                        <p class="card-text">Prato típico da Bahia, cheio de sabor e tradição.</p>
+                    </div>
+                </div>
+            </a>
+            <!-- Acarajé -->
+            <a href="detalhes.html?receita=acaraje" class="col text-decoration-none text-dark">
+                <div class="card" id="lista-receitas">
+                    <img src="https://th.bing.com/th/id/OIP.4dd9TVEBYLjYbqsVt0N-jwHaEK?w=311&h=180" class="card-img-top" alt="Acarajé">
+                    <div class="card-body">
+                        <h5 class="card-title">Acarajé</h5>
+                        <p class="card-text">Comida de rua baiana, deliciosa e apimentada.</p>
+                    </div>
+                </div>
+            </a>
+            <!-- Pato no tucupi -->
+            <a href="detalhes.html?receita=pato-no-tucupi" class="col text-decoration-none text-dark">
+                <div class="card" id="lista-receitas">
+                    <img src="https://th.bing.com/th/id/OIP.5t3NJevaNdabBfmf3AHnwQHaE8?w=247&h=180" class="card-img-top" alt="Pato no tucupi">
+                    <div class="card-body">
+                        <h5 class="card-title">Pato no tucupi</h5>
+                        <p class="card-text">Prato tradicional da culinária amazônica.</p>
+                    </div>
+                </div>
+            </a>
+            <!-- Tacacá -->
+            <a href="detalhes.html?receita=tacaca" class="col text-decoration-none text-dark">
+                <div class="card" id="lista-receitas">
+                    <img src="https://th.bing.com/th/id/OIP.OKI-_9Z4eAtcEb05ppyZAAHaE8?w=263&h=180" class="card-img-top" alt="Tacacá">
+                    <div class="card-body">
+                        <h5 class="card-title">Tacacá</h5>
+                        <p class="card-text">Prato típico da culinária paraense com sabor único.</p>
+                    </div>
+                </div>
+            </a>
+            <!-- Pão de queijo -->
+            <a href="detalhes.html?receita=pao-de-queijo" class="col text-decoration-none text-dark">
+                <div class="card" id="lista-receitas">
+                    <img src="https://i1.wp.com/ncultura.pt/wp-content/uploads/2017/11/shutterstock-579999919-e1510831911710.jpg?fit=2000%2C1335&ssl=1" class="card-img-top" alt="Pão de queijo">
+                    <div class="card-body">
+                        <h5 class="card-title">Pão de queijo</h5>
+                        <p class="card-text">Um dos mais amados quitutes brasileiros, perfeito para qualquer hora!</p>
+                    </div>
+                </div>
+            </a>
+                                <div class="container mt-4 text-end">
+                    <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalReceita">
+                        Nova Receita
+  </button>
+</div>
+                <!-- Modal Nova Receita -->
+<div class="modal fade" id="modalReceita" tabindex="-1" aria-labelledby="modalReceitaLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <form id="form-receita">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalReceitaLabel">Adicionar Receita</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3">
+            <label for="titulo" class="form-label">Título</label>
+            <input type="text" class="form-control" id="titulo" required>
+          </div>
+          <div class="mb-3">
+            <label for="ingredientes" class="form-label">Ingredientes</label>
+            <textarea class="form-control" id="ingredientes" rows="3" required></textarea>
+          </div>
+          <div class="mb-3">
+            <label for="imagem" class="form-label">URL da Imagem</label>
+            <input type="url" class="form-control" id="imagem">
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-primary">Salvar Receita</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Nosso novo script -->
+<script src="assets/js/main.js"></script>
+
+
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <!-- Rodapé Personalizado -->
+<footer class="custom-footer mt-5">
+    <div class="footer-left">
+        <h5>Sobre</h5>
+        <p>Esse projeto foi desenvolvido como parte da disciplina de Desinvolvimento Interface Web. Esse foi meu primeiro site usando JavaScript, aqui exploramos as principais receitas tradicionais brasileiras!</p>
+    </div>
+
+    <div class="footer-right">
+        <div class="profile">
+            <img src="minha-imagem.jpg" alt="Sua Foto" class="profile-img">
+            <div class="profile-info">
+                <p><strong>Nome:</strong> Augusto Araujo Cerdeira</p>
+                <p><strong>Curso:</strong> Sistema de Informaçao</p>
+                <p><strong>Turma:</strong> Noite</p>
+            </div>
+        </div>
+        <div class="social-links">
+            <a href="https://instagram.com/_guto_83" target="_blank">Instagram</a>
+            
+        </div>
+    </div>
+</footer>
+
+<!-- CSS do Rodapé -->
+<style>
+    .custom-footer {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 30px;
+        background-color: #212529;
+        color: white;
+        font-family: Arial, sans-serif;
+    }
+
+    .footer-left {
+        width: 100%;
+        max-width: 45%;
+    }
+
+    .footer-right {
+        width: 100%;
+        max-width: 45%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+    }
+
+    .profile {
+        display: flex;
+        align-items: center;
+        margin-bottom: 15px;
+    }
+
+    .profile-img {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        margin-right: 15px;
+        object-fit: cover;
+    }
+
+    .profile-info p {
+        margin: 2px 0;
+        font-size: 14px;
+    }
+
+    .social-links a {
+        text-decoration: none;
+        color: white;
+        margin: 5px 0;
+        font-size: 14px;
+        display: block;
+    }
+
+    .social-links a:hover {
+        color: #f0a500;
+    }
+
+    @media (max-width: 768px) {
+        .custom-footer {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .footer-left,
+        .footer-right {
+            max-width: 100%;
+            align-items: center;
+        }
+
+        .footer-right {
+            align-items: center;
+        }
+    }
+</style>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

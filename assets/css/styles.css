@@ -1,0 +1,23 @@
+.fotos img {
+    max-width: 200px;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* Galeria horizontal scroll */
+.fotos {
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 30px;
+    }
+}
