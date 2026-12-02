@@ -1,7 +1,8 @@
 .fotos img {
-    max-width: 200px;
-    height: auto;
-    border-radius: 5px;
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
 }
 
 /* Galeria horizontal scroll */
@@ -20,4 +21,15 @@
     h1 {
         font-size: 30px;
     }
+}
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+.card {
+    height: 100%;
+}
+.carousel-item img {
+    height: 350px;
+    object-fit: cover;
 }

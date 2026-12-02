@@ -2,19 +2,35 @@ document.addEventListener("DOMContentLoaded", () => {
   const receitasFixas = {
     feijoada: {
       nome: "Feijoada",
-      imagem: "https://th.bing.com/th/id/OIP.33eQGK8Tkm6Ia8W5XuFv-AHaE8",
+      imagem: "assets/img/feijoada1.jpeg",
     },
     "arroz-carreteiro": {
       nome: "Arroz Carreteiro",
-      imagem: "https://th.bing.com/th/id/OIP.ctEopPdtYDXegXzNCOCSFwHaE9",
+      imagem: "assets/img/arroz1.jpeg",
     },
     coxinha: {
       nome: "Coxinha",
-      imagem: "https://th.bing.com/th/id/OIP.oZPoN1xzKbLq0DHjGRihhgHaF7",
+      imagem: "assets/img/coxinha1.jpeg",
     },
     moqueca: {
       nome: "Moqueca de Peixe",
-      imagem: "https://th.bing.com/th/id/OIP.zZxTBTLXFrnA-UAW9CxQ5gHaEK?w=309&h=180&c=7&r=0&o=5&pid=1.7",
+      imagem: "assets/img/moqueca1.jpeg",
+    },
+    acaraje: {
+      nome: "Acarajé",
+      imagem: "assets/img/acaraje1.jpeg",
+    },
+    "pato-no-tucupi": {
+      nome: "Pato no Tucupi",
+      imagem: "assets/img/pato1.jpeg",
+    },
+    tacaca: {
+      nome: "Tacacá",
+      imagem: "assets/img/tacaca1.jpeg",
+    },
+    "pao-de-queijo": {
+      nome: "Pão de Queijo",
+      imagem: "assets/img/pao1.jpeg",
     },
   };
 
